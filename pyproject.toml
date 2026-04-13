@@ -1,0 +1,27 @@
+[project]
+name = "seal-hackathon"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.94.0",
+    "docx2txt>=0.9",
+    "fastapi>=0.115.12",
+    "httpx>=0.28.1",
+    "jupyter>=1.1.1",
+    "llama-index-core>=0.14.20",
+    "llama-index-readers-file>=0.6.0",
+    "openai>=2.31.0",
+    "pandas>=2.3.3",
+    "pillow>=12.2.0",
+    "psycopg[binary]>=3.3.3",
+    "psycopg2-binary>=2.9.11",
+    "python-dotenv>=1.2.2",
+    "requests>=2.33.1",
+    "uvicorn>=0.34.0",
+    "easyocr>=1.7.2",
+    "langchain>=1.2.15",
+    "langchain-openai>=1.1.12",
+    "langchain-community>=0.4.1",
+]

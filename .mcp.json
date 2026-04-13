@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "local-rag": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-local-rag"
+      ],
+      "env": {
+        "BASE_DIR": "N:\\project\\SEAL HACKATHON/docs"
+      }
+    }
+  }
+}
